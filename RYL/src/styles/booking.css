@@ -1,0 +1,559 @@
+/* Booking Page Styles */
+.booking-page .booking-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px 70px;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #f4f4f4;
+}
+
+.booking-page .booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.booking-page .booking-header-copy {
+  background: rgba(20, 20, 20, 0.95);
+  border-radius: 16px;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  padding: 32px 36px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  flex: 1;
+  min-width: 300px;
+}
+
+.booking-page .booking-tagline {
+  color: #27ae60;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 13px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.booking-page .booking-header-copy h1 {
+  color: #fff;
+  font-size: 42px;
+  margin: 0 0 16px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.booking-page .booking-description {
+  color: #ccc;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+.booking-page .back-btn {
+  background: rgba(39, 174, 96, 0.8);
+  border: 1px solid rgba(39, 174, 96, 0.4);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 50px;
+  width: auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.booking-page .back-btn:hover {
+  background: rgba(39, 174, 96, 1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+.booking-page .booking-form-wrapper {
+  background: rgba(20, 20, 20, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.booking-page .booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.booking-page .booking-side,
+.booking-page .booking-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.booking-page .booking-panel {
+  background: rgba(25, 25, 25, 0.95);
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-page .booking-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+.booking-page .booking-panel h2,
+.booking-page .booking-panel h3 {
+  color: #27ae60;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.booking-page .booking-panel h2,
+.booking-page .booking-panel h3 {
+  color: #55d47e;
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+.booking-page .booking-panel ul {
+  padding-left: 18px;
+  margin: 0;
+  color: #c7d1db;
+  list-style: disc;
+}
+
+.booking-page .booking-panel ul li {
+  margin-bottom: 10px;
+  line-height: 1.65;
+}
+
+.booking-page .selected-bike-panel {
+  padding: 0;
+}
+
+.booking-page .placeholder-panel,
+.booking-page .info-panel {
+  background: rgba(18, 22, 28, 0.92);
+}
+
+.booking-page .booking-panel p {
+  color: #b8c4d5;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.booking-page .selected-bike {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  background: rgba(30, 30, 30, 0.98);
+  padding: 28px;
+  border-radius: 16px;
+  margin-bottom: 0;
+  border-left: 4px solid #27ae60;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-page .selected-bike:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+.booking-page .selected-bike img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+}
+
+.booking-page .bike-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-page .bike-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.booking-page .bike-header h3 {
+  color: #27ae60;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.booking-page .change-bike-btn {
+  padding: 8px 16px;
+  background: rgba(39, 174, 96, 0.1);
+  border: 1px solid rgba(39, 174, 96, 0.3);
+  color: #27ae60;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.booking-page .change-bike-btn:hover {
+  background: rgba(39, 174, 96, 0.2);
+  color: #fff;
+  border-color: rgba(39, 174, 96, 0.5);
+}
+
+.booking-page .change-bike-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.booking-page .bike-specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.booking-page .bike-specs p {
+  padding: 10px 12px;
+  background: rgba(39, 174, 96, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.booking-page .bike-specs p strong {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.booking-page .bike-description {
+  padding: 16px 18px;
+  background: rgba(39, 174, 96, 0.1);
+  border-radius: 10px;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  margin-top: 8px;
+}
+
+.booking-page .bike-description strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.booking-page .booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.booking-page .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.booking-page .form-group {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.booking-page .form-group input,
+.booking-page .form-group textarea {
+  padding: 12px 16px;
+  border: 1px solid rgba(39, 174, 96, 0.3);
+  background: rgba(15, 15, 15, 0.8);
+  color: #f4f4f4;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-page .form-group input:focus,
+.booking-page .form-group textarea:focus {
+  outline: none;
+  border-color: #27ae60;
+  box-shadow: 0 0 8px rgba(39, 174, 96, 0.3);
+}
+
+.booking-page .form-group input.input-error,
+.booking-page .form-group textarea.input-error {
+  border-color: #dc3545;
+  background: rgba(220, 53, 69, 0.1);
+}
+
+.booking-page .error-text {
+  color: #dc3545;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.booking-page .form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.booking-page .submit-btn {
+  padding: 14px 28px;
+  background: rgba(39, 174, 96, 0.9);
+  border: 1px solid rgba(39, 174, 96, 0.5);
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  align-self: flex-start;
+}
+
+.booking-page .submit-btn:hover {
+  background: rgba(39, 174, 96, 1);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+.booking-page .success-message {
+  background: rgba(25, 25, 25, 0.95);
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  padding: 40px 30px;
+  border-radius: 12px;
+  text-align: center;
+  border-left: 4px solid #27ae60;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.booking-page .success-icon {
+  font-size: 48px;
+  color: #27ae60;
+  margin-bottom: 16px;
+}
+
+.booking-page .success-message h2 {
+  color: #27ae60;
+  font-size: 28px;
+  margin: 16px 0;
+}
+
+.booking-page .success-message p {
+  color: #ccc;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.booking-page .success-message .book-btn {
+  margin-top: 24px;
+  display: inline-block;
+  padding: 10px 20px;
+  background: rgba(39, 174, 96, 0.9);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Responsive Design for Booking */
+@media (max-width: 768px) {
+  .booking-page .booking-container {
+    padding: 30px 15px;
+  }
+
+  .booking-page .booking-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .booking-page .booking-form-wrapper {
+    padding: 24px;
+  }
+
+  .booking-page .booking-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .booking-page .selected-bike {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .booking-page .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-page .booking-header-copy h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-page .booking-container {
+    padding: 20px 10px;
+  }
+
+  .booking-page .booking-form-wrapper {
+    padding: 16px;
+  }
+
+  .booking-page .submit-btn {
+    width: 100%;
+  }
+
+  .booking-page .success-message {
+    padding: 30px 20px;
+  }
+
+  .booking-page .success-icon {
+    font-size: 40px;
+  }
+
+  .booking-page .success-message h2 {
+    font-size: 24px;
+  }
+}
+
+/* Bike Selection Styles */
+.booking-page .bike-selection {
+  margin-bottom: 30px;
+}
+
+.booking-page .bike-selection h2 {
+  color: #27ae60;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.booking-page .loading-bikes {
+  text-align: center;
+  padding: 40px;
+  color: #bbb;
+}
+
+.booking-page .bikes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.booking-page .bike-selection-card {
+  background: rgba(25, 25, 25, 0.95);
+  border-radius: 12px;
+  border: 1px solid rgba(39, 174, 96, 0.2);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.booking-page .bike-selection-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.booking-page .bike-selection-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.booking-page .bike-selection-info {
+  padding: 16px;
+}
+
+.booking-page .bike-selection-info h3 {
+  color: #27ae60;
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.booking-page .bike-price {
+  color: #27ae60;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0 0 6px 0;
+}
+
+.booking-page .bike-category {
+  color: #ccc;
+  margin: 0 0 12px 0;
+  font-size: 14px;
+}
+
+.booking-page .select-bike-btn {
+  width: 100%;
+  padding: 10px;
+  background: rgba(39, 174, 96, 0.9);
+  border: 1px solid rgba(39, 174, 96, 0.5);
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.booking-page .select-bike-btn:hover {
+  background: rgba(39, 174, 96, 1);
+}
+
+.booking-page .no-bikes {
+  text-align: center;
+  padding: 40px;
+  color: #bbb;
+}
+
+.booking-page .view-bikes-btn {
+  padding: 12px 24px;
+  background: rgba(39, 174, 96, 0.8);
+  border: 1px solid rgba(39, 174, 96, 0.4);
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.25s ease;
+  margin-top: 16px;
+}
+
+.booking-page .view-bikes-btn:hover {
+  background: rgba(39, 174, 96, 1);
+}

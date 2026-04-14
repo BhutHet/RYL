@@ -1,0 +1,167 @@
+.home-page {
+  font-family: 'Poppins', sans-serif;
+  color: #f4f4f4;
+  background: #0e0f15;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, rgba(231, 76, 60, 0.9), rgba(52, 152, 219, 0.9)), url('/src/assets/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 16px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+  color: #ebedef;
+  line-height: 1.5;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.btn-primary {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #34495e;
+  color: #fff;
+}
+
+.features-section,
+.bikes-section,
+.info-section {
+  padding: 70px 24px;
+}
+
+.features-section h2,
+.bikes-section h2,
+.info-section h2 {
+  text-align: center;
+  margin-bottom: 32px;
+  color: #e74c3c;
+}
+
+.features-grid,
+.info-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card,
+.info-content article {
+  background: #181a24;
+  border: 1px solid #2c2f3a;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card h3,
+.info-content article h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.feature-card p,
+.info-content article p {
+  margin: 0;
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+.bikes-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 24px;
+  gap: 12px;
+}
+
+.bikes-section .section-header h2 {
+  margin: 0;
+}
+
+.bikes-section .view-all {
+  background-color: #fff;
+  color: #e74c3c;
+}
+
+.bikes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .features-grid,
+  .info-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bikes-grid {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 70px 18px;
+  }
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .features-grid,
+  .info-content,
+  .bikes-grid {
+    grid-template-columns: 1fr;
+  }
+  .bikes-section .section-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .bikes-section .section-header .view-all {
+    margin-top: 10px;
+  }
+}

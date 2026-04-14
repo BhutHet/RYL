@@ -1,0 +1,57 @@
+/* Global Styles */
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Navigation Styles */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: black;
+  align-items: center;
+}
+
+.nav-logo {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-logo h2 {
+  margin: 0;
+  color: #27ae60;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #27ae60;
+}
+
+.admin-link {
+  background: #27ae60;
+  color: white !important;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.admin-link:hover {
+  background: #1e8449 !important;
+  color: white !important;
+  transform: scale(1.05);
+}
